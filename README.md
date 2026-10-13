@@ -16,13 +16,31 @@ I think I've got things running smoothly and fixed some major bugs, but feel fre
 
 See more info at https://academicpages.github.io/
 
-## To run locally (not on GitHub Pages, to serve on your own computer)
+## Local preview on macOS
 
-1. Clone the repository and made updates as detailed above
-1. Make sure you have ruby-dev, bundler, and nodejs installed: `sudo apt install ruby-dev ruby-bundler nodejs`
-1. Run `bundle clean` to clean up the directory (no need to run `--force`)
-1. Run `bundle install` to install ruby dependencies. If you get errors, delete Gemfile.lock and try again.
-1. Run `bundle exec jekyll liveserve` to generate the HTML and serve it from `localhost:4000` the local server will automatically rebuild and refresh the pages on change.
+From this repository's folder, run:
+
+```sh
+./preview.sh
+```
+
+Open http://127.0.0.1:4000 in your browser. Leave the terminal running while
+editing: the site rebuilds and the browser refreshes when content changes.
+Press Ctrl+C in the terminal to stop it. Restart the preview after editing
+`_config.yml` or `_config.dev.yml`.
+
+The preview uses `_config.dev.yml` to serve the site at the local root URL.
+Ruby dependencies and generated files are ignored by Git.
+
+For a fresh macOS setup with Homebrew, install Ruby and the required Bundler
+version once before running the preview:
+
+```sh
+brew install ruby@3.3
+export PATH="$(brew --prefix ruby@3.3)/bin:$PATH"
+gem install bundler -v 2.5.19 --install-dir .bundle/tools --no-document
+./preview.sh
+```
 
 # Changelog -- bugfixes and enhancements
 

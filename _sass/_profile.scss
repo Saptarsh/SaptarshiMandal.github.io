@@ -1,0 +1,187 @@
+/* Compact layouts for the research, teaching, and coursework pages. */
+.profile-page {
+  .page__title {
+    color: $about-accent;
+    line-height: 1.15;
+  }
+
+  h2 {
+    margin: 0 0 0.8em;
+    padding-bottom: 0.45em;
+    font-size: 1.1em;
+    color: $about-accent;
+    border-bottom: 1px solid mix(#fff, $about-accent, 80%);
+  }
+
+  h3 {
+    margin: 0 0 0.4em;
+    font-size: 1em;
+    line-height: 1.4;
+  }
+
+  #research-heading {
+    color: $about-secondary;
+    border-bottom-color: mix(#fff, $about-secondary, 80%);
+  }
+
+  p {
+    margin: 0 0 0.65em;
+  }
+
+  a,
+  a:visited {
+    color: $about-accent;
+  }
+
+  a:hover,
+  a:focus {
+    color: $about-accent-hover;
+  }
+
+  .profile-intro {
+    max-width: 48em;
+    margin-bottom: 0.7em;
+  }
+
+  .profile-meta {
+    font-size: 0.85em;
+    line-height: 1.55;
+  }
+
+  .profile-jump {
+    font-size: 0.85em;
+  }
+
+  .experience-grid,
+  .profile-grid,
+  .coursework-grid {
+    display: grid;
+    grid-template-columns: minmax(0, 1fr);
+    gap: 1.6em;
+    margin-top: 1.4em;
+
+    > section {
+      min-width: 0;
+    }
+  }
+
+  .profile-entry {
+    margin-bottom: 1em;
+    padding-bottom: 0.85em;
+    font-size: 0.9em;
+    line-height: 1.55;
+    border-bottom: 1px solid $border-color;
+
+    &:last-child {
+      margin-bottom: 0;
+      border-bottom: 0;
+    }
+  }
+
+  .profile-date {
+    display: inline-block;
+    margin-left: 0.6em;
+    font-size: 0.8em;
+    font-weight: normal;
+    white-space: nowrap;
+  }
+
+  .profile-links {
+    font-size: 0.85em;
+    line-height: 1.6;
+  }
+
+  .profile-details {
+    font-size: 0.9em;
+
+    summary {
+      color: $about-accent;
+      cursor: pointer;
+
+      &:hover {
+        color: $about-accent-hover;
+      }
+
+      &:focus-visible {
+        outline: 2px solid $about-accent;
+        outline-offset: 3px;
+      }
+    }
+
+    &[open] > summary {
+      margin-bottom: 0.7em;
+    }
+
+    ul {
+      padding-left: 1.2em;
+    }
+  }
+
+  .profile-more {
+    padding: 0.8em;
+    background: $about-surface;
+    border-radius: $border-radius;
+
+    .profile-entry:first-of-type {
+      margin-top: 1em;
+    }
+  }
+
+  .profile-skills {
+    padding: 1em;
+    font-size: 0.8em;
+    line-height: 1.55;
+    background: $about-surface;
+    border-radius: $border-radius;
+  }
+
+  .profile-list {
+    margin: 0;
+    padding: 0;
+    list-style: none;
+
+    li {
+      display: flex;
+      justify-content: space-between;
+      align-items: baseline;
+      gap: 0.8em;
+      padding: 0.6em 0;
+      border-bottom: 1px solid $border-color;
+
+      &:last-child {
+        border-bottom: 0;
+      }
+    }
+
+    .profile-date {
+      margin-left: 0;
+    }
+  }
+
+  .coursework-group {
+    padding: 1em;
+    font-size: 0.9em;
+    border: 1px solid mix(#fff, $about-accent, 85%);
+    border-radius: $border-radius;
+  }
+
+  .course-grade {
+    color: $about-accent;
+    font-weight: bold;
+    white-space: nowrap;
+  }
+
+  @media (min-width: 1100px) {
+    .experience-grid,
+    .profile-grid,
+    .coursework-grid {
+      grid-template-columns: repeat(2, minmax(0, 1fr));
+    }
+  }
+}
+
+@media print {
+  .profile-page details:not([open]) > :not(summary) {
+    display: block;
+  }
+}

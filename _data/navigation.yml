@@ -1,7 +1,7 @@
 main:
-  - title: "Projects / Work Experience"
+  - title: "Research and Industry experience"
     url: "/projects/"
-  - title: "Teaching Experience"
+  - title: "Teaching and Academic Service"
     url: "/teaching/"
   - title: "Coursework"
     url: "/coursework/"

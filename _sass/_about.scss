@@ -1,0 +1,134 @@
+/* Muted accents shared by the profile pages. */
+$about-accent: #286d68;
+$about-accent-hover: #1b4d49;
+$about-surface: #f2f8f7;
+$about-secondary: #415e86;
+$about-warm: #805b24;
+$about-warm-surface: #fbf6eb;
+
+.page--about {
+  @include breakpoint($large) {
+    padding-right: 0;
+  }
+
+  .page__title {
+    color: $about-accent;
+  }
+
+  .page__content h2,
+  .page__content h3 {
+    color: $about-secondary;
+  }
+
+  .page__content h2 {
+    border-bottom-color: mix(#fff, $about-secondary, 80%);
+  }
+
+  .page__content a {
+    color: $about-accent;
+
+    &:visited {
+      color: $about-accent;
+    }
+
+    &:hover,
+    &:focus {
+      color: $about-accent-hover;
+    }
+  }
+
+  .notice--info {
+    margin: 1.25em 0 !important;
+    font-size: 0.85em !important;
+    background-color: $about-warm-surface;
+    border-left: 3px solid $about-warm;
+    box-shadow: none;
+
+    > p:first-child strong {
+      color: $about-warm;
+    }
+  }
+
+  .home-highlights {
+    display: grid;
+    grid-template-columns: minmax(0, 1fr);
+    gap: 1em;
+    margin-bottom: 1em;
+
+    article {
+      display: flex;
+      flex-direction: column;
+      min-width: 0;
+      padding: 0.85em;
+      border: 1px solid mix(#fff, $about-secondary, 85%);
+      border-radius: $border-radius;
+    }
+
+    h3 {
+      margin: 0 0 0.6em;
+      font-size: 0.95em;
+      line-height: 1.4;
+    }
+
+    p {
+      margin-bottom: 0.75em;
+      font-size: 0.85em;
+      line-height: 1.55;
+    }
+
+    .home-links {
+      margin: auto 0 0;
+      font-size: 0.75em;
+    }
+
+    @media (min-width: 768px) {
+      grid-template-columns: repeat(3, minmax(0, 1fr));
+    }
+  }
+
+  .home-research-link {
+    font-size: 0.85em;
+  }
+
+  .home-news {
+    margin: 0 0 1em;
+    padding-left: 1.2em;
+
+    li {
+      margin-bottom: 0.8em;
+      font-size: 0.9em;
+      line-height: 1.55;
+    }
+  }
+
+  .home-archive {
+    padding: 0.8em 1em;
+    border: 1px solid mix(#fff, $about-secondary, 85%);
+    border-radius: $border-radius;
+    font-size: 0.9em;
+
+    summary {
+      color: $about-accent;
+      cursor: pointer;
+
+      &:hover {
+        color: $about-accent-hover;
+      }
+
+      &:focus-visible {
+        outline: 2px solid $about-accent;
+        outline-offset: 3px;
+      }
+    }
+
+    &[open] > summary {
+      margin-bottom: 1.2em;
+    }
+  }
+}
+
+@media print {
+  .page--about .home-archive:not([open]) > :not(summary) {
+    display: block;
+  }
+}

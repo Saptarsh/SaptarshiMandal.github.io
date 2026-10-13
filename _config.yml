@@ -144,6 +144,7 @@ exclude:
   - log
   - node_modules
   - package.json
+  - preview.sh
   - tmp
   - vendor
 keep_files:
