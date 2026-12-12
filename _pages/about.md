@@ -14,7 +14,7 @@ I am a Ph.D. candidate in [Electrical and Computer Engineering](https://ece.illi
 <div class="notice--info" markdown="1">
 **Seeking postdoctoral and industry opportunities**
 
-I am seeking **postdoctoral positions** and **full-time industry roles** in machine learning and sequential decision-making. **Expected graduation: August 2027.**
+I am seeking **postdoctoral positions** and **full-time industry roles** in machine learning and sequential decision-making. **Expected graduation: April-May 2027.**
 
 [Curriculum vitae]({{ site.baseurl }}/files/CV_SAPTARSHI.pdf) · [Get in touch](mailto:{{ site.author.email }})
 </div>
